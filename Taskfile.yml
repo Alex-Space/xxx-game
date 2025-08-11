@@ -1,0 +1,14 @@
+version: "3"
+
+tasks:
+  dev:
+    desc: Запуск сервера с авто‑перезапуском (Air)
+    dir: server
+    cmds:
+      - go run github.com/air-verse/air@latest -c .air.toml
+
+  serve:
+    desc: Обычный запуск без вотчера
+    dir: server
+    cmds:
+      - go run ./cmd/app
