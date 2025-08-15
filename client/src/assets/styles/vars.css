@@ -1,0 +1,46 @@
+:root {
+    --bg-primary: #000;
+    --color-elem-bg-primary: #000;
+    --bg-sections: #191921;
+    --bg-no-active: #0a0a0e;
+    --bg-border: #5b5b5b;
+    --bg-bars: #474040;
+    --color-border-bars-default: #867878;
+    --color-link-hover: #b3b3b3;
+    --color-hp: #c43030;
+    --color-hp-border: #630b0b;
+    --color-exp: #c4ba30;
+    --color-exp-border: #63590b;
+    --bg-btn-primary: #454569;
+    --bg-btn-secondary: #343445;
+    --bg-inset-shadow-color: #25253d;
+
+    --color-primary: #fff;
+    --color-secondary: #1e1e1e;
+
+    --font-main: 'Neue Pixel Sans', sans-serif;
+
+    --frame-border: 2px solid var(--bg-inset-shadow-color);
+    --transition-default: all 0.2s ease-in-out;
+
+    --input-shadow: 1px 1px 1px var(--color-elem-bg-primary);
+
+    --shadow-color: #0b0b0b;
+    --tw-shadow:
+        2px 0px 0px 0px #0b0b0b, -2px -2px 0px 0px var(--bg-inset-shadow-color) inset,
+        2px 2px 0px 0px var(--bg-inset-shadow-color) inset, 0px 3px 0px var(--shadow-color),
+        -2px 0px 0px var(--shadow-color), 0px -2px 0px var(--shadow-color);
+    --tw-shadow-tabs:
+        2px 0px 0px 0px #0b0b0b, -2px 0px 0px 0px var(--bg-inset-shadow-color) inset,
+        2px 2px 0px 0px var(--bg-inset-shadow-color) inset, -2px 0px 0px var(--shadow-color),
+        0px -2px 0px var(--shadow-color);
+    --tw-shadow-btn:
+        2px 0px 0px 0px #0b0b0b, -2px -2px 0px 0px var(--bg-btn-primary) inset,
+        2px 2px 0px 0px var(--bg-btn-primary) inset, 0px 3px 0px var(--shadow-color), -2px 0px 0px var(--shadow-color),
+        0px -2px 0px var(--shadow-color);
+    --tw-shadow-colored:
+        4px 0px 0px 0px var(--tw-shadow-color), 2px 0px 0px 0px var(--tw-shadow-color),
+        inset -2px -2px 0px 0px var(--tw-shadow-color), inset 2px 2px 0px 0px var(--tw-shadow-color);
+    --tw-ring-offset-shadow: 0 0 #0000;
+    --tw-ring-shadow: 0 0 #0000;
+}

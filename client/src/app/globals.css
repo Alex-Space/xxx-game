@@ -1,0 +1,56 @@
+@import '../assets/styles/normalize.css';
+@import '../assets/styles/fonts.css';
+@import '../assets/styles/vars.css';
+
+html,
+body {
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+body {
+    color: var(--color-primary);
+    background: var(--background);
+    font-family: var(--font-main);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 400;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.framePrimary {
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+    background: var(--bg-sections);
+}
+
+.page {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    justify-content: space-between;
+    gap: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    html {
+        color-scheme: dark;
+    }
+}

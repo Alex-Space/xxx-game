@@ -1,0 +1,57 @@
+.formGroup {
+    position: relative;
+
+    label {
+        position: absolute;
+        top: -8px;
+        left: 3;
+        background: var(--bg-bars);
+        padding: 0 4px;
+        font-size: 13px;
+        border-top: 1px solid var(--color-border-bars-default);
+
+        &::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 1px;
+            height: 8px;
+            background: var(--color-border-bars-default);
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 0;
+            width: 1px;
+            height: 8px;
+            background: var(--color-border-bars-default);
+        }
+    }
+
+    input {
+        min-width: 300px;
+        background: var(--bg-bars);
+        border: 1px solid var(--color-border-bars-default);
+        box-shadow: var(--input-shadow);
+        font-size: 18px;
+        padding: 5px;
+
+        &:focus-visible {
+            border: 1px solid var(--color-primary);
+            border-radius: 0;
+            outline: none;
+        }
+
+        &:focus-visible + label {
+            border-top-color: var(--color-primary);
+
+            &::before,
+            &::after {
+                background: var(--color-primary);
+            }
+        }
+    }
+}

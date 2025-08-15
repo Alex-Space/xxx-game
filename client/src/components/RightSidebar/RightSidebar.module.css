@@ -1,0 +1,9 @@
+.rightSidebar {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 600px;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+}
