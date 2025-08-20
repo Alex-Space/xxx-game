@@ -1,0 +1,19 @@
+.input {
+    background: var(--bg-bars);
+    border: 1px solid var(--color-border-bars-default);
+    box-shadow: var(--input-shadow);
+    font-size: 18px;
+    padding: 5px;
+    width: 100%;
+    transition: var(--transition-default);
+
+    &:focus-visible {
+        border: 1px solid var(--color-primary);
+        border-radius: 0;
+        outline: none;
+    }
+}
+
+.error {
+    border-color: var(--color-hp) !important;
+}

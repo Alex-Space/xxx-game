@@ -1,0 +1,45 @@
+.tabsContainer {
+    width: 100%;
+}
+
+.tabsHeader {
+    display: flex;
+    gap: 5px;
+}
+
+.tabButton {
+    box-shadow: var(--custom-shadow-tabs);
+    background: var(--bg-no-active);
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    color: var(--color-text-secondary);
+    transition: var(--transition-default);
+    position: relative;
+
+    &:hover {
+        color: var(--color-text-primary);
+        background: var(--bg-btn-primary);
+    }
+}
+
+.tabButtonActive {
+    background: var(--bg-sections);
+    pointer-events: none;
+
+    &::after {
+        content: '';
+        background: var(--bg-sections);
+        width: calc(100% - 4px);
+        height: 3px;
+        display: block;
+        position: absolute;
+        bottom: -3px;
+        left: 2px;
+    }
+}
+
+.tabsContent {
+    width: 100%;
+}

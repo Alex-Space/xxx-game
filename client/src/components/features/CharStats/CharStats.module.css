@@ -1,0 +1,116 @@
+.charStats {
+    width: 100%;
+}
+
+.charStat {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    flex-direction: column;
+}
+
+.charFaceContainer {
+    position: relative;
+    box-shadow: var(--custom-shadow);
+    border: 2px solid var(--color-elem-bg-primary);
+    margin-bottom: 10px;
+
+    img {
+        display: block;
+    }
+}
+
+.charLevelContainer {
+    background: var(--color-elem-bg-primary);
+    gap: 5px;
+    padding: 2px;
+    display: flex;
+    position: absolute;
+    bottom: 0px;
+    right: 0;
+}
+
+.charName {
+    text-align: left;
+    width: 100%;
+    font-size: 16px;
+    padding: 0 4px 2px;
+    background: var(--color-elem-bg-primary);
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+}
+
+.healthBarContainer,
+.expBarContainer {
+    position: relative;
+    width: 100%;
+}
+
+.CharSidebarInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.healthProgress,
+.expProgress {
+    width: 100%;
+    height: 15px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    border: none;
+    border-radius: 0;
+    background: #eee;
+
+    box-shadow: var(--custom-shadow);
+}
+
+.healthProgress {
+    border: 1px solid var(--color-hp-border);
+}
+
+.expProgress {
+    border: 1px solid var(--color-exp-border);
+}
+
+.healthProgress::-webkit-progress-bar,
+.expProgress::-webkit-progress-bar {
+    background: var(--bg-bars);
+}
+
+.healthProgress::-webkit-progress-value {
+    background: var(--color-hp);
+    border-radius: 0;
+}
+
+.expProgress::-webkit-progress-value {
+    background: var(--color-exp);
+    border-radius: 0;
+}
+
+.healthProgress::-moz-progress-bar {
+    background: var(--color-hp);
+    border-radius: 0;
+}
+
+.expProgress::-moz-progress-bar {
+    background: var(--color-exp);
+    border-radius: 0;
+}
+
+.healthText,
+.expText {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--color-primary);
+    text-shadow: 1px 1px 1px var(--color-elem-bg-primary);
+    pointer-events: none;
+    letter-spacing: 1px;
+    font-size: 12px;
+}

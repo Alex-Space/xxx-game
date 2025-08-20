@@ -1,0 +1,53 @@
+.leftSidebar {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 200px;
+    height: 100vh;
+    display: flex;
+}
+
+.sidebarHeader {
+    width: 100%;
+    border-bottom: var(--frame-border);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+
+    .headerIcons {
+        display: flex;
+        gap: 10px;
+
+        a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1;
+        }
+    }
+
+    svg {
+        width: 24px;
+        height: 24px;
+        gap: 10px;
+    }
+}
+
+.charInfo {
+    padding: 15px;
+    width: 100%;
+}
+
+.link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    transition: var(--transition-default);
+
+    &:hover {
+        color: var(--color-link-hover);
+    }
+}

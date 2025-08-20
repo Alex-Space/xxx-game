@@ -1,0 +1,6 @@
+.errorMessage {
+    color: var(--color-hp);
+    font-size: 12px;
+    margin-top: 4px;
+    display: block;
+}

@@ -1,0 +1,12 @@
+.formField {
+    position: relative;
+}
+
+.formField:not(.error) input:focus-visible + label {
+    border-top-color: var(--color-primary);
+
+    &::before,
+    &::after {
+        background: var(--color-primary);
+    }
+}

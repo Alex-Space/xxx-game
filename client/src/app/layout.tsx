@@ -1,4 +1,4 @@
-import IconSprite from '@/components/IconSprite';
+import IconSprite from '@/components/ui/atoms/IconSprite';
 import type { Metadata } from "next";
 import "./globals.css";
 

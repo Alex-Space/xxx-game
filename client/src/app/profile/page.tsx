@@ -1,7 +1,7 @@
-import LeftSidebar from '@/components/LeftSidebar';
-import MainSection from '@/components/MainSection';
-import ProfileSettings from '@/components/ProfileSettings';
-import RightSidebar from '@/components/RightSidebar';
+import LeftSidebar from '@/components/features/LeftSidebar';
+import ProfileSettings from '@/components/features/ProfileSettings';
+import RightSidebar from '@/components/features/RightSidebar';
+import MainSection from '@/components/layout/MainSection';
 
 export default function Home() {
     return (
