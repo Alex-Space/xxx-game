@@ -1,3 +1,4 @@
+import CityMap from '@/components/features/CityMap/CityMap';
 import styles from './MainSection.module.css';
 
 interface MainSectionProps {
@@ -13,6 +14,7 @@ export default function MainSection({ title, children }: MainSectionProps) {
             </header>
             <section className={styles.content}>
                 <h2 className={styles.contentTitle}>{children}</h2>
+                <CityMap />
             </section>
             <footer className={`${styles.footer} framePrimary`}>Footer</footer>
         </main>

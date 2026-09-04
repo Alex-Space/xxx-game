@@ -1,0 +1,16 @@
+.player {
+    position: absolute;
+    left: 0;
+    right: 0;
+}
+
+.cell {
+    position: relative;
+    width: 64px;
+    height: 64px;
+
+    img {
+        width: 64px;
+        height: 64px;
+    }
+}
